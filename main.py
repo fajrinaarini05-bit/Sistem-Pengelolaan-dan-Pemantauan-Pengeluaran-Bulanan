@@ -15,7 +15,7 @@ def tampil_tanggal(tanggal):
     return tanggal[8:10] + "-" + tanggal[5:7] + "-" + tanggal[:4]
 
 def baca_data():
-    """Baca semua baris. Format tiap baris: tanggan, item, jumlah"""
+    """Baca semua baris. Format tiap baris: tanggal, item, jumlah"""
     data = []
     try:
         with open(FILE, "r") as f:
